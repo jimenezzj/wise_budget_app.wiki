@@ -6,4 +6,6 @@ En cuanto a las tecnologías a utilizar para la app, como base de datos sería O
 
 En futuro se planea crear varias versiones de esta app en la que el back-end sea una REST API y el UI una de tipo SPA construido en Vue. Además, también se planea crear una version que se le podría llamar un monolito moderno; ya que, el UI sería construido combinando Vue y Laravel que usaría a la vez los conceptos de SSR y SPA. Abajo de este párrafo se adjuntarán los links si los proyectos ya se encuentran en desarrollo.
 
+## Objetivos
 
+## Contribuidores
