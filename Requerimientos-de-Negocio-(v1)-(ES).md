@@ -6,9 +6,9 @@ El usuario debe poder crear presupuestos que le permitan llevar un ahorro de alg
 
 El usuario podrá administrar presupuestos, objetivos y transacciones para varias cuentas, las cuales, podrán estar relacionadas a una cuenta bancaria o no.
 
-Debe haber una sección la cual es un blog en la que los usuarios pueden compartir sus ideas acerca de las finanzas
+Debe haber una sección la cual es un blog en la que los usuarios pueden compartir sus ideas acerca de las finanzas. Cada vez que se desee crea un blog debe ser aprobado primeramente por un usuario administrador de la app
 
-### Nice to have
+### Bonito de tener (Opcional)
 
 ***
 
